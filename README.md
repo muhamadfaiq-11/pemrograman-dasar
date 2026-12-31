@@ -29,18 +29,18 @@ pemrograman-dasar/
 
 | Folder | Materi / Topik Utama |
 | :--- | :--- |
-| `minggu ke-2` | Algoritma Pemrograman |
-| `minggu ke-3` | [Isi topik minggu ke-3] |
-| `minggu ke-4` | [Isi topik minggu ke-4] |
-| `minggu ke-5` | [Isi topik minggu ke-5] |
-| `minggu ke-6` | [Isi topik minggu ke-6] |
-| `minggu ke-7` | [Isi topik minggu ke-7] |
-| `minggu ke-9` | [Isi topik minggu ke-9] |
-| `minggu ke-10` | [Isi topik minggu ke-10] |
-| `minggu ke-11` | [Isi topik minggu ke-11] |
-| `minggu ke-12` | [Isi topik minggu ke-12] |
-| `minggu ke-13` | [Isi topik minggu ke-13] |
-| `minggu ke-14` | [Isi topik minggu ke-14] |
+| `minggu ke-2` | Dasar Pemrograman |
+| `minggu ke-3` | Problem Solving |
+| `minggu ke-4` | Algoritma Pemrograman |
+| `minggu ke-5` | Aturan Flowchart |
+| `minggu ke-6` | Struktur Pseudocode |
+| `minggu ke-7` | If, If - Else, Nested If|
+| `minggu ke-9` | For, While, Do-While |
+| `minggu ke-10` | Studi Kasus |
+| `minggu ke-11` | Deklarasi Inisialisasi |
+| `minggu ke-12` | Array Dua Dimensi |
+| `minggu ke-13` | Fungsi Deklarasi |
+| `minggu ke-14` | Studi Kasus |
 
 ## Latihan Mandiri (CodeChef)
 
