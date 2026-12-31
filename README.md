@@ -7,6 +7,7 @@ Repositori arsip tugas mata kuliah **Pemrograman Dasar** (S1 Teknik Informatika,
 ```text
 pemrograman-dasar/
 ├── codechef/
+|   ├── HOT COLD.cpp
 │   └── VOLCONTROL.cpp
 ├── minggu ke-2/
 ├── minggu ke-3/
@@ -46,7 +47,8 @@ pemrograman-dasar/
 
 | Kode Soal | Tingkat | Bahasa | File Solusi | Tautan Soal |
 | :--- | :--- | :--- | :--- | :--- |
-| VOLCONTROL | DIFF500 | C++ | `codechef/VOLCONTROL.cpp` | [CodeChef - VOLCONTROL](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/VOLCONTROL) |
+| VOLCONTROL | DIFF409 | C++ | `codechef/VOLCONTROL.cpp` | [CodeChef - VOLCONTROL](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/VOLCONTROL) |
+| HOT COLD | DIFF410 | C++ | `codechef/HOT COLD.cpp` | [CodeChef - VOLCONTROL](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/HOTCOLD) |
 
 ## Cara Menjalankan Kode (Lokal)
 
