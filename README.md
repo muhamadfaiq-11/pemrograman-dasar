@@ -29,7 +29,7 @@ pemrograman-dasar/
 
 | Folder | Materi / Topik Utama |
 | :--- | :--- |
-| `minggu ke-2` | [Isi topik minggu ke-2] |
+| `minggu ke-2` | Algoritma Pemrograman |
 | `minggu ke-3` | [Isi topik minggu ke-3] |
 | `minggu ke-4` | [Isi topik minggu ke-4] |
 | `minggu ke-5` | [Isi topik minggu ke-5] |
