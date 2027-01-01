@@ -7,7 +7,11 @@ Repositori arsip tugas mata kuliah **Pemrograman Dasar** (S1 Teknik Informatika,
 ```text
 pemrograman-dasar/
 ├── codechef/
-|   ├── HOT COLD.cpp
+|   ├── FLOW002.cpp
+|   ├── FBC.cpp
+|   ├── HOTCOLD.cpp
+|   ├── PARLIAMENT.cpp
+|   ├── PROINC.cpp
 │   └── VOLCONTROL.cpp
 ├── minggu ke-2/
 ├── minggu ke-3/
@@ -47,8 +51,12 @@ pemrograman-dasar/
 
 | Kode Soal | Tingkat | Bahasa | File Solusi | Tautan Soal |
 | :--- | :--- | :--- | :--- | :--- |
+| FBC | DIFF419 | C++ | `codechef/FBC.cpp` | [CodeChef - FBC](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/FBC) |
+| FLOW002 | DIFF420 | C++ | `codechef/FLOW002.cpp` | [CodeChef - FLOW002](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/FLOW002) |
+| HOTCOLD | DIFF410 | C++ | `codechef/HOTCOLD.cpp` | [CodeChef - HOTCOLD](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/HOTCOLD) |
+| PARLIAMENT | DIFF419 | C++ | `codechef/PARLIAMENT.cpp` | [CodeChef - PARLIAMENT](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/PARLIAMENT) |
+| PROINC | DIFF414 | C++ | `codechef/PROINC.cpp` | [CodeChef - PROINC](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/PROINC) |
 | VOLCONTROL | DIFF409 | C++ | `codechef/VOLCONTROL.cpp` | [CodeChef - VOLCONTROL](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/VOLCONTROL) |
-| HOT COLD | DIFF410 | C++ | `codechef/HOT COLD.cpp` | [CodeChef - VOLCONTROL](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/HOTCOLD) |
 
 ## Cara Menjalankan Kode (Lokal)
 
