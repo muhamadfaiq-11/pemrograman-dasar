@@ -7,11 +7,18 @@ Repositori arsip tugas mata kuliah **Pemrograman Dasar** (S1 Teknik Informatika,
 ```text
 pemrograman-dasar/
 ├── codechef/
+|   ├──BROKENPHONE.cpp
+|   ├──CMASKS.cpp
 |   ├── FLOW002.cpp
 |   ├── FBC.cpp
 |   ├── HOTCOLD.cpp
+|   ├──MANIPULATE.cpp
+|   ├──MAXIMUMSUBS.cpp
 |   ├── PARLIAMENT.cpp
 |   ├── PROINC.cpp
+|   ├──SPECIALITY.cpp
+|   ├──TVDISC.cpp
+|   ├──TYRE.cpp
 │   └── VOLCONTROL.cpp
 ├── minggu ke-2/
 ├── minggu ke-3/
@@ -51,11 +58,18 @@ pemrograman-dasar/
 
 | Kode Soal | Tingkat | Bahasa | File Solusi | Tautan Soal |
 | :--- | :--- | :--- | :--- | :--- |
+| BROKENPHONE | DIFF451 | C++ | `codechef/BROKENPHONE.cpp` | [CodeChef - BROKENPHONE](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/BROKENPHONE) |
+| CMASKS | DIFF432 | C++ | `codechef/CMASKS.cpp` | [CodeChef - CMASKS](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/CMASKS) |
 | FBC | DIFF419 | C++ | `codechef/FBC.cpp` | [CodeChef - FBC](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/FBC) |
 | FLOW002 | DIFF420 | C++ | `codechef/FLOW002.cpp` | [CodeChef - FLOW002](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/FLOW002) |
 | HOTCOLD | DIFF410 | C++ | `codechef/HOTCOLD.cpp` | [CodeChef - HOTCOLD](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/HOTCOLD) |
+| MANIPULATE | DIFF427 | C++ | `codechef/MANIPULATE.cpp` | [CodeChef - MANIPULATE](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/MANIPULATE) |
+| MAXIMUMSUBS | DIFF427 | C++ | `codechef/MAXIMUMSUBS.cpp` | [CodeChef - MAXIMUMSUBS](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/MAXIMUMSUBS) |
 | PARLIAMENT | DIFF419 | C++ | `codechef/PARLIAMENT.cpp` | [CodeChef - PARLIAMENT](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/PARLIAMENT) |
 | PROINC | DIFF414 | C++ | `codechef/PROINC.cpp` | [CodeChef - PROINC](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/PROINC) |
+| SPECIALITY | DIFF434 | C++ | `codechef/SPECIALITY.cpp` | [CodeChef - SPECIALITY](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/SPECIALITY) |
+| TVDISC | DIFF447 | C++ | `codechef/TVDISC.cpp` | [CodeChef - TVDISC](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/TVDISC) |
+| TYRE | DIFF452 | C++ | `codechef/TYRE.cpp` | [CodeChef - TYRE](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/TYRE) |
 | VOLCONTROL | DIFF409 | C++ | `codechef/VOLCONTROL.cpp` | [CodeChef - VOLCONTROL](https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/VOLCONTROL) |
 
 ## Cara Menjalankan Kode (Lokal)
